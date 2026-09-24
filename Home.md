@@ -15,4 +15,4 @@ Hoş geldiniz! Bu Wiki alanında [CodeHub] yazılımının kurulumu, kullanımı
 ### 🟢 Güncel Durum
 - **Son Sürüm:** `v1.0.0`
 - **Durum:** 🟢 Çalışıyor / Güvenli
-- **Desteklenen Sistemler:** Windows 10 / 11 (x64)
+- **Desteklenen Sistemler:** Windows 10 / 11 (x64) Steam App (x86)
