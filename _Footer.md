@@ -1,1 +1,1 @@
-**64x Indirme Linki : (64x)**
+**64x Indirme Linki : **
